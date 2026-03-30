@@ -3,7 +3,7 @@
 // === Global Variables & Setup ===
 const IS_LOCAL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
 // IMPORTANT: Paste your Render.com / PythonAnywhere LIVE URLs here before launching to Netlify!
-const LIVE_BACKEND_URL = 'https://your-live-backend-api.onrender.com';
+const LIVE_BACKEND_URL = 'https://arya-final.onrender.com';
 const API_BASE_URL = IS_LOCAL ? 'http://localhost:5001' : LIVE_BACKEND_URL;
 
 // Authentication Check: Redirect unauthenticated users
